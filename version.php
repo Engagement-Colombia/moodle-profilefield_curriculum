@@ -31,5 +31,5 @@ $plugin->requires     = 2024100700;
 $plugin->supported    = [405, 501];
 $plugin->maturity     = MATURITY_BETA;
 $plugin->dependencies = [
-    'local_curriculum' => 2026020800
+    'local_curriculum' => 2026020800,
 ];

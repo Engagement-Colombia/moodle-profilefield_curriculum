@@ -5,7 +5,7 @@ A Moodle user profile field plugin that allows users to select curriculum progra
 ## Requirements
 
 - Moodle 4.5 or higher
-- local_curriculum plugin (version 2026020800 or higher)
+- local_curriculum plugin
 
 ## Installation
 

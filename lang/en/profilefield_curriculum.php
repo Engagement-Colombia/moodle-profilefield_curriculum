@@ -26,8 +26,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Curriculum';
-$string['selectaprogram'] = 'Search or select a program...';
-$string['profiledefaultdatainvalid'] = 'Default data must be a valid program ID';
-$string['programnotfound'] = 'The specified program does not exist or is disabled';
 $string['profiledefaultdata'] = 'Default Program ID';
 $string['profiledefaultdata_help'] = 'Optionally specify a default program by entering its ID. This should correspond to an enabled program in the curriculum system. If left blank, no default program will be set for new users.';
+$string['profiledefaultdatainvalid'] = 'Default data must be a valid program ID';
+$string['programnotfound'] = 'The specified program does not exist or is disabled';
+$string['selectaprogram'] = 'Search or select a program...';
