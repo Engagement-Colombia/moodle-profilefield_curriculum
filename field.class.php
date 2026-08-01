@@ -34,7 +34,7 @@ require_once($CFG->libdir . '/form/autocomplete.php');
  */
 class profile_field_curriculum extends profile_field_base {
     /** @var int $datakey The program ID associated with this field. */
-    public $datakey;
+    public $datakey = null;
 
     /**
      * Constructor method.
@@ -171,9 +171,7 @@ class profile_field_curriculum extends profile_field_base {
      * @param stdClass $user User object.
      */
     public function edit_load_user_data($user) {
-        if (!empty($this->datakey)) {
-            $user->{$this->inputname} = $this->datakey;
-        }
+        $user->{$this->inputname} = $this->datakey;
     }
 
     /**
